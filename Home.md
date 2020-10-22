@@ -4,6 +4,6 @@ This is a GUI application for providing basic analysis tools for text files.
 
 Here you can see the associated documentation.
 
-* Required packages and how to deploy this app on your local machine
-* How the App works
-* Further Queries
+* [Specifications](https://github.com/Ruchika06/LAP_Lab3/wiki/Specifications)
+* [Required packages and how to deploy this app on your local machine](https://github.com/Ruchika06/LAP_Lab3/wiki/How_To_Deploy_on_Local_Machine)
+* [Further Queries](https://github.com/Ruchika06/LAP_Lab3/wiki/Queries]
